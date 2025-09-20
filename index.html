@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+     <h1 id="text">Multiple Timers App</h1>
+     <p id="note-text">Note if the entered minutes or seconds is greater than 60 its automatically converted</p>
+    <div class="main-container">
+       
+        <div class="timer-input">
+            <div class="times">
+                <p id="time-text">Set Time</p>
+                <input type="number" id="hours" placeholder="HH">
+                <h1 class="seperator">:</h1>
+                <input type="number" id="minutes" placeholder="MM" min="0" max="59">
+                <h1 class="seperator">:</h1>
+                <input type="number" id="seconds" placeholder="SS" min="0" max="59">
+                <button id="start">Set</button>
+            </div>
+        </div>
+    </div>
+    <div id="active-timers">
+            <p id="current-time-text">Current Timers</p>
+        </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
