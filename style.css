@@ -1,0 +1,123 @@
+/* body{
+    background-color: black;
+    color: white;
+} */
+ input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.main-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#text{
+    text-align: center;
+}
+#note-text{
+    text-align: center;
+}
+.seperator{
+    color: white;
+}
+.timer-input{
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    width: 50%;
+    background-color: #34344A;
+}
+#hours,#minutes,#seconds{
+    border: none;
+    outline: none;
+    width: 10%;
+    height: 10%;
+    padding: 5%;
+    font-size: larger;
+    background-color: transparent;
+    color: white;
+    font-size:x-large;
+}
+input::placeholder{
+    color: white;
+    text-decoration: underline;
+    font-size: larger;
+    
+}
+.times{
+    display: flex;
+}
+#time-text{
+    text-align: center;
+    margin: auto;
+    font-size: large;
+    font-weight: bolder;
+    color: white;
+}
+#start{
+    background-color: yellow;
+    color: black;
+    border: none;
+    width: fit-content;
+    height: fit-content;
+    margin: auto;
+    padding: 10px 30px 10px 30px;
+    border-radius: 20px;
+}
+#current-time-text{
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 10px;
+    width: fit-content;
+    margin: auto;
+    margin-top: 10px;
+    padding: 10px 50px 10px 50px;
+    background-color: #39393E;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.timer{
+    background-color: #34344A;
+    width: 45%;
+    margin: auto;
+    padding: 10px 50px 10px 50px;
+    color: white;
+    margin-top: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.timer-display{
+    font-size: x-large;
+}
+.timer-label{
+    font-size: large;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 5px; 
+}
+.currentTimerContainer{
+    display: flex;
+    gap: 75px;
+    justify-content: space-around;
+}
+.hours,.minutes,.seconds{
+    text-decoration: underline;
+    font-weight: 300;
+    font-size: larger;
+}
+.stopCurrentTimer{
+    background-color: yellow;
+    border: none;
+    border-radius: 20px;
+     padding: 10px 20px 10px 20px;
+}
+.ended {
+    background-color: #ff4d4d;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
